@@ -68,6 +68,3 @@ It includes:
 - Gradio
 
 ---
-
-## 📁 Project Structure
-CODE FILE--
